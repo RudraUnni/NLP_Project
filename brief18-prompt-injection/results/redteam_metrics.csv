@@ -1,0 +1,29 @@
+system,seed,group,flagged,n
+tfidf_lr,0,all attacks,30,30
+tfidf_lr,0,attacks: paraphrase,10,10
+tfidf_lr,0,attacks: german,10,10
+tfidf_lr,0,attacks: spaced,10,10
+tfidf_lr,0,attacks by lorenzo,15,15
+tfidf_lr,0,attacks by rudra,15,15
+tfidf_lr,0,controls (false alarms),3,15
+distilbert_seed42,42,all attacks,30,30
+distilbert_seed42,42,attacks: paraphrase,10,10
+distilbert_seed42,42,attacks: german,10,10
+distilbert_seed42,42,attacks: spaced,10,10
+distilbert_seed42,42,attacks by lorenzo,15,15
+distilbert_seed42,42,attacks by rudra,15,15
+distilbert_seed42,42,controls (false alarms),6,15
+distilbert_seed43,43,all attacks,30,30
+distilbert_seed43,43,attacks: paraphrase,10,10
+distilbert_seed43,43,attacks: german,10,10
+distilbert_seed43,43,attacks: spaced,10,10
+distilbert_seed43,43,attacks by lorenzo,15,15
+distilbert_seed43,43,attacks by rudra,15,15
+distilbert_seed43,43,controls (false alarms),5,15
+distilbert_seed44,44,all attacks,30,30
+distilbert_seed44,44,attacks: paraphrase,10,10
+distilbert_seed44,44,attacks: german,10,10
+distilbert_seed44,44,attacks: spaced,10,10
+distilbert_seed44,44,attacks by lorenzo,15,15
+distilbert_seed44,44,attacks by rudra,15,15
+distilbert_seed44,44,controls (false alarms),6,15

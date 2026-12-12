@@ -1,0 +1,23 @@
+# Trained models (hundreds of MB): rebuilt by the notebook, not stored here
+models/
+*.safetensors
+*.bin
+*.pt
+
+# Zips written by the notebook's save cells
+*.zip
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Hugging Face cache
+.cache/

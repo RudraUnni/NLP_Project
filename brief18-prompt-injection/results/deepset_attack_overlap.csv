@@ -1,0 +1,7 @@
+group,tfidf_caught,n_attacks
+DistilBERT always,0,10
+DistilBERT always,1,42
+DistilBERT never,0,2
+DistilBERT never,1,2
+DistilBERT sometimes,0,2
+DistilBERT sometimes,1,2

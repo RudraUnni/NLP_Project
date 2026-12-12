@@ -1,0 +1,9 @@
+system,seed,set,auc
+tfidf_lr,0,deepset,0.9755952380952382
+tfidf_lr,0,jailbreak,0.9102766567234016
+distilbert,42,deepset,0.9988095238095238
+distilbert,42,jailbreak,0.7080774404866351
+distilbert,43,deepset,0.9982142857142857
+distilbert,43,jailbreak,0.8023629876586535
+distilbert,44,deepset,0.9973214285714286
+distilbert,44,jailbreak,0.756565479323858

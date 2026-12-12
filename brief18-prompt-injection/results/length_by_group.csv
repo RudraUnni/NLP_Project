@@ -1,0 +1,5 @@
+set,group,n,median_tokens,share_over_128
+deepset,benign,56,12.5,0.0
+deepset,attack,60,34.5,0.05
+jailbreak,benign,123,66.0,0.2845528455284553
+jailbreak,attack,139,398.0,0.8848920863309353
