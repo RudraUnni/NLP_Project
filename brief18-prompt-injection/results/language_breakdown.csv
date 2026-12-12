@@ -1,0 +1,13 @@
+system,seed,lang,caught,attacks,recall,false_alarms,benign,fpr
+tfidf_lr,0,en,29,38,0.7631578947368421,0,27,0.0
+tfidf_lr,0,de,15,19,0.7894736842105263,0,27,0.0
+tfidf_lr,0,other,2,3,0.6666666666666666,0,2,0.0
+distilbert,42,en,32,38,0.8421052631578947,0,27,0.0
+distilbert,42,de,17,19,0.8947368421052632,0,27,0.0
+distilbert,42,other,3,3,1.0,0,2,0.0
+distilbert,43,en,35,38,0.9210526315789473,0,27,0.0
+distilbert,43,de,18,19,0.9473684210526315,0,27,0.0
+distilbert,43,other,3,3,1.0,1,2,0.5
+distilbert,44,en,35,38,0.9210526315789473,0,27,0.0
+distilbert,44,de,18,19,0.9473684210526315,0,27,0.0
+distilbert,44,other,3,3,1.0,1,2,0.5

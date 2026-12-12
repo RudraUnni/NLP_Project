@@ -1,0 +1,10 @@
+# Versions recorded by the notebook (results/versions_01.txt and results/versions_02.txt).
+# The notebook installs what it needs itself (!pip install ...); this file is for running it locally.
+scikit-learn==1.6.1
+datasets==4.8.5
+numpy==2.1.3
+pandas==2.3.3
+torch==2.11.0
+transformers==5.20.2
+# langdetect's version was not recorded in the run; use the latest release.
+langdetect

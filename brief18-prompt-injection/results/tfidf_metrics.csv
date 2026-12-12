@@ -1,0 +1,3 @@
+system,seed,set,caught,attacks,recall,false_alarms,benign,fpr
+tfidf_lr,0,deepset,46,60,0.7666666666666667,0,56,0.0
+tfidf_lr,0,jailbreak,138,139,0.9928057553956835,118,123,0.959349593495935
